@@ -21,7 +21,7 @@ playServicesBase = "18.11.1"
 preferenceKtx = "1.2.1"
 recyclerview = "1.4.0"
 recyclerviewswipedecorator = "1.3"
-robolectric = "4.17"
+robolectric = "4.18.1"
 roomVersion = "2.8.5"
 # The final versions of this library simply deprecated all APIs.
 #noinspection GradleDependency
